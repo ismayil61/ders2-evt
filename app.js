@@ -1,17 +1,17 @@
 $(document).ready(function() {
-    $("#kecid-btn").click(function() {
-        $("#kecid-qutu").toggle();
+    $("#toggle1").click(function() {
+        $("#toggle2").toggle();
     });
 
-    $("#it-btn").click(function() {
-        $("#it-qutu").fadeToggle();
+    $("#fade1").click(function() {
+        $("#fade2").fadeToggle();
     });
 
-    $("#saffaf-btn").click(function() {
-        $("#saffaf-qutu").fadeTo("slow", 0.25);
+    $("#fadeTo1").click(function() {
+        $("#fadeTo2").fadeTo("slow", 0.25);
     });
 
-    $("#surus-btn").click(function() {
-        $("#surus-qutu").slideToggle();
+    $("#slide1").click(function() {
+        $("#slide2").slideToggle();
     });
 });
