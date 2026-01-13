@@ -1,0 +1,20 @@
+.konteyner {
+    display: inline-block;
+    margin: 10px;
+}
+
+.element {
+    width: 120px;
+    height: 100px;
+    background: #e74c3c;
+    margin-top: 5px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button {
+    width: 120px;
+    padding: 10px;
+}
